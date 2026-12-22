@@ -1,0 +1,23 @@
+{
+  "name": "telegram-ubot-replication",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Telegram MTProto userbot for K/B betting lists, recaps, aliases, access control, rolls and broadcast. Local SQLite only.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "login": "node scripts/login.js",
+    "test": "node --test tests/*.test.js",
+    "db:migrate": "node scripts/migrate.js",
+    "db:backup": "node scripts/backup.js",
+    "db:restore": "node scripts/restore.js",
+    "docs:matrix": "node scripts/generate-feature-matrix.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "telegram": "^2.26.21"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
