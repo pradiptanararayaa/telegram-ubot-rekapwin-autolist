@@ -1,6 +1,6 @@
-# Telegram UBot — K/B Betting Userbot (local SQLite)
+# Telegram UBot
 
-Node.js/CommonJS + GramJS (MTProto user session) + local SQLite (`better-sqlite3`) bot replicating the K/B list, recap, alias, access, roll/sticker and broadcast command set from `telegram_ubot_replication_spec.md`.
+Node.js/CommonJS + GramJS (MTProto user session) + local SQLite (`better-sqlite3`) bot K/B list, recap, alias, access, roll/sticker and broadcast command
 
 No remote database. Data lives in `data/userbot.db` (WAL, foreign keys, busy timeout), with versioned migrations, pre-migration backups, and manual backup/restore scripts.
 
